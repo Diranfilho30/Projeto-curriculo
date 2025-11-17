@@ -1,0 +1,122 @@
+    nav {
+        background-color: #fff;
+        padding: 0;
+        border-bottom: 2px solid black;
+        margin: 0;
+    }
+
+    nav ul  {
+        list-style:none;
+        padding: 0;
+        margin:0;
+        display: flex;
+        justify-content: flex-end;
+        width: 100%;
+    }
+    
+    * {
+        box-sizing: border-box;
+    }
+    
+    nav ul li {
+        padding: 8px 15px;
+        border-right:1px solid #333;
+        line-height: 1.5;
+    }
+    nav ul  li:last-child  {
+        border-right:none;
+        
+    }
+    nav ul li a {
+        text-decoration:none;
+        color:#333;
+        white-space:nowrap;
+    }
+
+    body {
+        margin: 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    
+     .linha.preta {
+        border: none;
+        border-top: 2px solid black;
+        width: calc(100% + 40px);
+        margin: 20px -20px;
+        padding: 0;
+        display: block;
+    }
+    
+.sobre-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0;
+    padding: 0 20px;
+}
+
+.sobre-foto {
+    flex-shrink: 0;
+}
+
+.sobre-foto img {
+    border-radius: 10px;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto h2 {
+    margin-top: 0;
+}
+
+.sobre {
+        font-size: 14px;
+        text-align: center;
+    }
+    
+
+
+
+
+     .projetos {
+  display:flex;   
+  gap: 150px;     
+  color:black;
+}
+
+.projetos a {
+  color:black;    
+  text-decoration:none; 
+}
+  
+
+
+     
+     
+
+    .skills{
+        font-size: 14px;
+        text-align: center;
+    }
+    .Contato {
+        font-size: 14px;
+        text-align: center;
+    }
+.info {
+        font-size: 14px;
+        text-align: center;
+    }
+
+.desc {
+    font-size: 14px;
+    text-align: right;
+    font-weight: bold;
+    
+}
+
+#enviarbtn {
+    border-radius: 25px;
+}
